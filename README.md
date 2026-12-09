@@ -4,7 +4,7 @@
 </picture>
 
 [![Descargar para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.0.0/Rythm-Android.apk)
+[![Descargar para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.1.0/Rythm-Android.apk)
 
 **Windows x64** · El botón descarga siempre el instalador de la última versión estable.<br>
 **Android 12 o posterior (ARM64)** · Abre la APK en tu móvil para instalar Rythm.

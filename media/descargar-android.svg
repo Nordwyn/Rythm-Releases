@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="44" viewBox="0 0 250 44" role="img" aria-labelledby="title">
+  <title id="title">Descargar para Android</title>
+  <rect x="0.5" y="0.5" width="249" height="43" rx="9" fill="#A78BFA" stroke="#7552BD"/>
+  <g fill="none" stroke="#201431" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 13v12m-5-5 5 5 5-5"/>
+    <path d="M16 25v5h16v-5"/>
+  </g>
+  <text x="44" y="28" fill="#201431" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Descargar para Android</text>
+</svg>

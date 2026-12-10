@@ -4,10 +4,10 @@
 </picture>
 
 [![Descargar Rythm 5.2.0 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.2.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.2.0/Rythm-Android.apk)
+[![Descargar Rythm 2.2.1 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.2.1/Rythm-Android.apk)
 
 **Windows 5.2.0 · x64** · El botón descarga el instalador único de la última versión estable.<br>
-**Android 2.2.0 · Android 12 o posterior (ARM64)** · Abre la APK en tu móvil para instalar Rythm.
+**Android 2.2.1 · Android 12 o posterior (ARM64)** · Una sola app para el móvil y Android Auto. Si ya tienes Rythm, abre **Ajustes → Actualizaciones → Check for updates**.
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca mientras suena una canción, prepara la siguiente en la cola y ajusta el fundido entre ambas.
 
@@ -37,6 +37,10 @@ Pulsa una captura para verla a tamaño completo.
 1. Abre **Settings → Application → About Rythm** y pulsa **Buscar actualizaciones**.
 2. Si hay una versión disponible, pulsa **Actualizar ahora** para descargarla.
 3. Cuando la descarga esté lista, pulsa **Reiniciar y actualizar**. Rythm se cerrará y volverá a abrirse al terminar. Puedes comprobar la versión instalada en **About Rythm**.
+
+## Novedades en Android 2.2.1
+
+En Android Auto, **Biblioteca** aparece primero y da acceso a playlists, álbumes, artistas, favoritos y canciones recientes. En pantallas compatibles, toca el artista o el álbum de la canción en reproducción para explorarlo cuando tenga un enlace. [Notas de Android 2.2.1](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.2.1)
 
 ## Novedades en Windows 5.2.0 y Android 2.2.0
 

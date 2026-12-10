@@ -3,11 +3,11 @@
   <img src="media/rythm-light.svg" alt="Rythm" width="220">
 </picture>
 
-[![Descargar para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.1.0/Rythm-Android.apk)
+[![Descargar Rythm 5.2.0 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
+[![Descargar Rythm 2.2.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.2.0/Rythm-Android.apk)
 
-**Windows x64** · El botón descarga siempre el instalador de la última versión estable.<br>
-**Android 12 o posterior (ARM64)** · Abre la APK en tu móvil para instalar Rythm.
+**Windows 5.2.0 · x64** · El botón descarga el instalador único de la última versión estable.<br>
+**Android 2.2.0 · Android 12 o posterior (ARM64)** · Abre la APK en tu móvil para instalar Rythm.
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca mientras suena una canción, prepara la siguiente en la cola y ajusta el fundido entre ambas.
 
@@ -38,6 +38,8 @@ Pulsa una captura para verla a tamaño completo.
 2. Si hay una versión disponible, pulsa **Actualizar ahora** para descargarla.
 3. Cuando la descarga esté lista, pulsa **Reiniciar y actualizar**. Rythm se cerrará y volverá a abrirse al terminar. Puedes comprobar la versión instalada en **About Rythm**.
 
-## Versión 5.1.5
+## Novedades en Windows 5.2.0 y Android 2.2.0
 
-Esta versión corrige el fallo por el que Rythm podía cerrarse al actualizar desde su acceso directo y seguir en la versión anterior. [Notas de la 5.1.5](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.1.5)
+Con **Auto**, cada canción usa la mejor calidad compatible disponible. Si falta una calidad, Rythm elige la siguiente en silencio. Puedes activar Auto en **Ajustes → Biblioteca y caché → Calidad de reproducción** en Windows y en **Ajustes → Calidad de audio** en Android.
+
+En Windows, las páginas entran con un fundido y el panel «Ahora suena» se desliza desde la derecha. En Android, la portada se reduce al pausar y recupera su tamaño al reanudar. [Notas de Windows 5.2.0](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.2.0) · [Notas de Android 2.2.0](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.2.0)

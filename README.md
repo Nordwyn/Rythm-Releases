@@ -1,57 +1,45 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/rythm-dark.svg">
-  <img src="media/rythm-light.svg" alt="Rythm" width="220">
+  <img src="media/rythm-light.svg" alt="Rythm" width="196">
 </picture>
 
-[![Descargar Rythm 5.2.1 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.3.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.3.0/Rythm-Android.apk)
+[![Descargar Rythm 5.3.0 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
+[![Descargar Rythm 2.4.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.0/Rythm-Android.apk)
 
-**Windows 5.2.1 · x64** · El botón descarga el instalador único de la última versión estable.<br>
-**Android 2.3.0 · Android 12 o posterior (ARM64)** · Una sola app para el móvil y Android Auto. Si ya tienes Rythm, abre **Ajustes → Actualizaciones → Check for updates**.
+**Windows 5.3.0 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.3.0)<br>
+**Android 2.4.0 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.4.0)
 
-Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca mientras suena una canción, prepara la siguiente en la cola y ajusta el fundido entre ambas.
+Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca, prepara la siguiente canción y ajusta el fundido entre ambas.
 
-![Inicio de Rythm con la biblioteca a la izquierda, las portadas en el centro y Good Days de SZA en el panel de reproducción](media/inicio.png)
+[![Inicio de Rythm en Windows con la biblioteca, las portadas y el panel Sonando ahora](media/inicio.png)](media/inicio.png)
 
-Las capturas se tomaron en Rythm 5.1.5 para Windows con una biblioteca de demostración.
+## Dos notas en ámbar
 
-## Qué puedes hacer con Rythm en Windows
+El nuevo símbolo aparece en el móvil, el escritorio y los controles del sistema. El ámbar es el color predeterminado. Si ya elegiste un color personal o el modo dinámico de la portada, Rythm conserva tu elección.
 
-- **Escuchar con tu cuenta o como invitado.** Conecta YouTube Music para ver tus playlists, favoritos y recomendaciones. Como invitado, puedes escuchar desde el reproductor oficial de YouTube dentro de la misma ventana.
-- **Elegir qué suena después.** Reordena la cola a mano, usa Smart Queue o inicia una radio a partir de una canción. Rythm puede guardar la canción, la posición y la cola para la próxima vez que abras la app.
-- **Mezclar y ajustar el sonido.** Elige un fundido clásico o el modo DJ, que da más tiempo al relevo de los graves entre canciones. Selecciona tu salida de audio y ajusta el ecualizador de diez bandas con un preajuste o banda por banda.
-- **Descubrir y crear mezclas.** Explora los rasgos musicales de un tema en Song DNA, busca canciones similares o prepara una selección con Mix Builder y Ask Rythm.
-- **Escuchar con otras personas.** Inicia una Rythm Jam desde el reproductor y comparte el código de la sala.
-- **Personalizar la interfaz.** Conserva el lavanda de Rythm, elige tu propio color o deja que la portada de la canción marque el color del reproductor.
+En Windows, el nombre aparece al abrir la aplicación y se desvanece para dejar solo las dos notas. Si prefieres reducir el movimiento, verás el símbolo directamente. En Android, tanto **Rythm Original** como **Rythm Compact** incorporan la nueva identidad, al igual que el widget y las notificaciones.
 
-## Más capturas
+## Tu música en Windows y Android
 
-| Un álbum por dentro | El sonido a tu medida |
+- **Biblioteca y perfil.** Conecta tu cuenta de YouTube Music para acceder a playlists, favoritos y recomendaciones. Pulsa tu nombre en Windows o toca tu foto en Android para ver el perfil.
+- **Cola y mezclas.** Decide qué suena después y enlaza las canciones con un fundido clásico o con el modo DJ.
+- **Calidad automática.** Elige **Auto** para reproducir cada canción con la mejor calidad compatible disponible.
+- **En el escritorio.** Explora Song DNA, prepara una selección con Mix Builder y Ask Rythm, ajusta el ecualizador de diez bandas o comparte una sesión de Rythm Jam. También puedes escuchar como invitado desde el reproductor oficial de YouTube en la misma ventana.
+- **En el móvil.** Alterna entre **Original** y **Compact** desde **Ajustes → Apariencia → Distribución de la app** sin interrumpir la música.
+- **En el coche.** Desde la biblioteca de Android Auto puedes explorar tus playlists, álbumes, artistas, favoritos y canciones recientes.
+
+## Explora un álbum o un artista
+
+| Álbum | Artista |
 | --- | --- |
-| [![IGOR de Tyler, The Creator, con su portada, duración y lista de canciones](media/album.png)](media/album.png) | [![Ecualizador de diez bandas con el preajuste Bass Boost y la salida de audio seleccionada](media/ecualizador.png)](media/ecualizador.png) |
+| [![IGOR de Tyler, The Creator, con su portada y lista de canciones](media/album.png)](media/album.png) | [![Página de SZA con sus canciones populares y su discografía](media/artista.png)](media/artista.png) |
 
-Pulsa una captura para verla a tamaño completo.
+Capturas de Rythm 5.3.0 para Windows con una biblioteca de demostración. Pulsa una imagen para verla a tamaño completo.
 
-## Actualizar Rythm en Windows
+## Actualizar desde la app
 
-1. Abre **Settings → Application → About Rythm** y pulsa **Buscar actualizaciones**.
-2. Si hay una versión disponible, pulsa **Actualizar ahora** para descargarla.
-3. Cuando la descarga esté lista, pulsa **Reiniciar y actualizar**. Rythm se cerrará y volverá a abrirse al terminar. Puedes comprobar la versión instalada en **About Rythm**.
+**Windows** · Abre **Ajustes → Application → About Rythm** y pulsa **Buscar actualizaciones**. Elige **Actualizar ahora** y, cuando termine la descarga, **Reiniciar y actualizar**.
 
-## Novedades en Android 2.3.0
+**Android** · Abre **Ajustes → Actualizaciones → Check for updates** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
 
-En **Ajustes → Apariencia → Distribución de la app** puedes alternar entre **Rythm Original** y **Rythm Compact** sin interrumpir la música. Compact reúne tus accesos en cuadrícula y añade aleatorio y repetición al reproductor. Las portadas animadas se detienen en reposo y las playlists largas guardan el progreso sin reescribir la cola completa. [Notas de Android 2.3.0](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.3.0)
-
-## Novedades en Windows 5.2.1 y Android 2.2.2
-
-Tu cuenta tiene un perfil propio, con su foto de YouTube Music, accesos a biblioteca y favoritos, y controles para cambiar de cuenta o cerrar sesión. En Windows, ábrelo desde tu nombre en la barra lateral. En Android, toca tu foto en Inicio. Ajustes tiene su propio acceso. [Notas de Windows 5.2.1](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.2.1) · [Notas de Android 2.2.2](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.2.2)
-
-## Novedades en Android 2.2.1
-
-En Android Auto, **Biblioteca** aparece primero y da acceso a playlists, álbumes, artistas, favoritos y canciones recientes. En pantallas compatibles, toca el artista o el álbum de la canción en reproducción para explorarlo cuando tenga un enlace. [Notas de Android 2.2.1](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.2.1)
-
-## Novedades en Windows 5.2.0 y Android 2.2.0
-
-Con **Auto**, cada canción usa la mejor calidad compatible disponible. Si falta una calidad, Rythm elige la siguiente en silencio. Puedes activar Auto en **Ajustes → Biblioteca y caché → Calidad de reproducción** en Windows y en **Ajustes → Calidad de audio** en Android.
-
-En Windows, las páginas entran con un fundido y el panel «Ahora suena» se desliza desde la derecha. En Android, la portada se reduce al pausar y recupera su tamaño al reanudar. [Notas de Windows 5.2.0](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.2.0) · [Notas de Android 2.2.0](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.2.0)
+[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Android 2.4.0](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.0/Rythm-Android-2.4.0-source.tar.gz)

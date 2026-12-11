@@ -4,10 +4,10 @@
 </picture>
 
 [![Descargar Rythm 5.2.1 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.2.2 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.2.2/Rythm-Android.apk)
+[![Descargar Rythm 2.3.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.3.0/Rythm-Android.apk)
 
 **Windows 5.2.1 · x64** · El botón descarga el instalador único de la última versión estable.<br>
-**Android 2.2.2 · Android 12 o posterior (ARM64)** · Una sola app para el móvil y Android Auto. Si ya tienes Rythm, abre **Ajustes → Actualizaciones → Check for updates**.
+**Android 2.3.0 · Android 12 o posterior (ARM64)** · Una sola app para el móvil y Android Auto. Si ya tienes Rythm, abre **Ajustes → Actualizaciones → Check for updates**.
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca mientras suena una canción, prepara la siguiente en la cola y ajusta el fundido entre ambas.
 
@@ -37,6 +37,10 @@ Pulsa una captura para verla a tamaño completo.
 1. Abre **Settings → Application → About Rythm** y pulsa **Buscar actualizaciones**.
 2. Si hay una versión disponible, pulsa **Actualizar ahora** para descargarla.
 3. Cuando la descarga esté lista, pulsa **Reiniciar y actualizar**. Rythm se cerrará y volverá a abrirse al terminar. Puedes comprobar la versión instalada en **About Rythm**.
+
+## Novedades en Android 2.3.0
+
+En **Ajustes → Apariencia → Distribución de la app** puedes alternar entre **Rythm Original** y **Rythm Compact** sin interrumpir la música. Compact reúne tus accesos en cuadrícula y añade aleatorio y repetición al reproductor. Las portadas animadas se detienen en reposo y las playlists largas guardan el progreso sin reescribir la cola completa. [Notas de Android 2.3.0](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.3.0)
 
 ## Novedades en Windows 5.2.1 y Android 2.2.2
 

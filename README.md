@@ -4,14 +4,16 @@
 </picture>
 
 [![Descargar Rythm 5.3.1 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.4.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.0/Rythm-Android.apk)
+[![Descargar Rythm 2.4.1 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.1/Rythm-Android.apk)
 
 **Windows 5.3.1 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.3.1)<br>
-**Android 2.4.0 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.4.0)
+**Android 2.4.1 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.4.1)
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca, prepara la siguiente canción y ajusta el fundido entre ambas.
 
 [![Inicio de Rythm en Windows con la biblioteca, las portadas y el panel Sonando ahora](media/inicio.png)](media/inicio.png)
+
+**Android 2.4.1** corrige las pausas al terminar un fundido DJ y prepara el inicio de la siguiente canción para que puedas saltar antes. También mejora la compatibilidad con Android 12.
 
 **Windows 5.3.1** corrige el icono de la barra de tareas si aún aparece la R morada. Al abrir la app, Rythm actualiza el acceso anclado con las notas ámbar.
 
@@ -44,4 +46,4 @@ Capturas de Rythm 5.3.0 para Windows con una biblioteca de demostración. Pulsa 
 
 **Android** · Abre **Ajustes → Actualizaciones → Check for updates** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
 
-[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Android 2.4.0](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.0/Rythm-Android-2.4.0-source.tar.gz)
+[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Android 2.4.1](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.1/Rythm-Android-2.4.1-source.tar.gz)

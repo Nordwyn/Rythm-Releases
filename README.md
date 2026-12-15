@@ -3,19 +3,22 @@
   <img src="media/rythm-light.svg" alt="Rythm" width="196">
 </picture>
 
-[![Descargar Rythm 5.3.2 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.4.2 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.2/Rythm-Android.apk)
+[![Descargar Rythm 5.4.0 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
+[![Descargar Rythm 2.5.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.5.0/Rythm-Android.apk)
 
-**Windows 5.3.2 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.3.2)<br>
-**Android 2.4.2 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.4.2)
+**Windows 5.4.0 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.4.0)<br>
+**Android 2.5.0 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.5.0)
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca, prepara la siguiente canción y ajusta el fundido entre ambas.
 
 [![Inicio de Rythm en Windows con la biblioteca, las portadas y el panel Sonando ahora](media/inicio.png)](media/inicio.png)
 
-**Android 2.4.2** permite minimizar el reproductor deslizando hacia abajo desde la portada, el título o los controles. Funciona en Original y Compact. Desliza en horizontal para ajustar el progreso y el volumen.
+## Novedades de Windows 5.4.0 y Android 2.5.0
 
-**Windows 5.3.2** unifica el nombre de Rythm en los ajustes, los avisos y las copias de seguridad. Al actualizar, la aplicación recupera las preferencias, la sesión y la cola guardadas.
+- **Listas sin conexión.** Abre una playlist y activa **Mantener actualizada por Wi-Fi**. Rythm revisa los cambios mientras está en ejecución y tiene acceso a una red Wi-Fi sin límite de datos.
+- **Espacio de almacenamiento.** Si una canción aparece en varias listas, Rythm guarda una sola copia en el dispositivo. Ajusta el límite de las descargas automáticas en Ajustes. Los directos requieren conexión. Las descargas de la aplicación oficial de YouTube Music se guardan por separado.
+- **No me gusta.** Excluye canciones de las selecciones automáticas de Rythm en este dispositivo. Puedes deshacerlo desde Ajustes.
+- **Gestos en Android.** Desliza la portada hacia la izquierda para pasar a la siguiente canción o a la derecha para volver a la anterior. Desliza hacia abajo para minimizar el reproductor.
 
 ## Dos notas en ámbar
 
@@ -46,4 +49,4 @@ Capturas de Rythm 5.3.0 para Windows con una biblioteca de demostración. Pulsa 
 
 **Android** · Abre **Ajustes → Actualizaciones → Check for updates** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
 
-[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Android 2.4.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.4.2/Rythm-Android-2.4.2-source.tar.gz)
+[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Android 2.5.0](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.5.0/Rythm-Android-2.5.0-source.tar.gz)

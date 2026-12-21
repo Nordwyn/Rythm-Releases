@@ -3,17 +3,23 @@
   <img src="media/rythm-light.svg" alt="Rythm" width="196">
 </picture>
 
-[![Descargar Rythm 5.5.0 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.6.0 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.0/Rythm-Android.apk)
+[![Descargar Rythm 5.5.1 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
+[![Descargar Rythm 2.6.1 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.1/Rythm-Android.apk)
 
-**Windows 5.5.0 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.5.0)<br>
-**Android 2.6.0 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.6.0)
+**Windows 5.5.1 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.5.1)<br>
+**Android 2.6.1 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.6.1)
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca, prepara la siguiente canción y ajusta el fundido entre ambas.
 
 [![Inicio de Rythm en Windows con la biblioteca, las portadas y el panel Sonando ahora](media/inicio.png)](media/inicio.png)
 
-## Novedades de Windows 5.5.0 y Android 2.6.0
+## Novedades de Windows 5.5.1 y Android 2.6.1
+
+- **La cola viaja completa.** Al pasar de un móvil a otro, Rythm Connect conserva las listas largas, las canciones que repetiste a propósito y el orden del álbum. Si el destino falla, Rythm intenta reanudar la escucha en el móvil de origen y respeta las pausas manuales.
+- **Preescucha DJ.** Rythm evita adelantar la canción cuando el fundido está bloqueado por un vídeo o por la reproducción continua de un álbum. En Android, prepara antes la siguiente pista al usar puntos de mezcla manuales.
+- **Descargas protegidas en Windows.** Rythm recupera los datos de las descargas desde una copia local cuando es posible. Los archivos que no se pueden identificar se muestran aparte y quedan fuera de la limpieza automática.
+
+## Connect, mezclas y almacenamiento
 
 - **Continúa la escucha.** Vincula tu móvil y tu PC con Rythm Connect. Cambia de dispositivo y conserva la canción, la posición, la cola pendiente y los modos de reproducción. Actualiza ambas aplicaciones para usar esta función.
 - **Ajusta la mezcla.** Con el modo DJ en Windows o el fundido inteligente en Android, abre la cola y elige cuánto recortar del final, cuántos segundos se solapan y dónde empieza la segunda canción. La preescucha avanza hasta el fundido. Puedes guardar los puntos para esa pareja de canciones.
@@ -56,4 +62,4 @@ Capturas de Rythm 5.3.0 para Windows con una biblioteca de demostración. Pulsa 
 
 **Android** · Abre **Ajustes → Actualizaciones → Check for updates** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
 
-[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.5.0](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.5.0/Rythm-Windows-5.5.0-source.tar.gz) · [Código fuente y compilación de Android 2.6.0](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.0/Rythm-Android-2.6.0-source.tar.gz)
+[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.5.1](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.5.1/Rythm-Windows-5.5.1-source.tar.gz) · [Código fuente y compilación de Android 2.6.1](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.1/Rythm-Android-2.6.1-source.tar.gz)

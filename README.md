@@ -3,15 +3,19 @@
   <img src="media/rythm-light.svg" alt="Rythm" width="196">
 </picture>
 
-[![Descargar Rythm 5.5.1 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
+[![Descargar Rythm 5.5.2 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
 [![Descargar Rythm 2.6.2 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.2/Rythm-Android.apk)
 
-**Windows 5.5.1 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.5.1)<br>
+**Windows 5.5.2 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.5.2)<br>
 **Android 2.6.2 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.6.2)
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca, prepara la siguiente canción y ajusta el fundido entre ambas.
 
 [![Inicio de Rythm en Windows con la biblioteca, las portadas y el panel Sonando ahora](media/inicio.png)](media/inicio.png)
+
+## Novedades de Windows 5.5.2
+
+El modo DJ libera antes la memoria que usa para preparar mezclas entre canciones largas. Si saltas de canción, Rythm cancela las tareas pendientes que ya no hacen falta. Mantiene la precisión del análisis y las curvas de fundido.
 
 ## Novedades de Android 2.6.2
 
@@ -67,4 +71,4 @@ Capturas de Rythm 5.3.0 para Windows con una biblioteca de demostración. Pulsa 
 
 **Android** · Abre **Ajustes → Actualizaciones → Check for updates** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
 
-[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.5.1](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.5.1/Rythm-Windows-5.5.1-source.tar.gz) · [Código fuente y compilación de Android 2.6.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.2/Rythm-Android-2.6.2-source.tar.gz)
+[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.5.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.5.2/Rythm-Windows-5.5.2-source.tar.gz) · [Código fuente y compilación de Android 2.6.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.2/Rythm-Android-2.6.2-source.tar.gz)

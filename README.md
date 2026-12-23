@@ -4,10 +4,10 @@
 </picture>
 
 [![Descargar Rythm 5.5.2 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.6.2 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.2/Rythm-Android.apk)
+[![Descargar Rythm 2.6.3 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.3/Rythm-Android.apk)
 
 **Windows 5.5.2 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.5.2)<br>
-**Android 2.6.2 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.6.2)
+**Android 2.6.3 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.6.3)
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca, prepara la siguiente canción y ajusta el fundido entre ambas.
 
@@ -17,10 +17,10 @@ Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu bibl
 
 El modo DJ libera antes la memoria que usa para preparar mezclas entre canciones largas. Si saltas de canción, Rythm cancela las tareas pendientes que ya no hacen falta. Mantiene la precisión del análisis y las curvas de fundido.
 
-## Novedades de Android 2.6.2
+## Novedades de Android 2.6.3
 
-- **DJ más ligero.** El análisis de ritmo necesita menos memoria y usa menos hilos de CPU. Al pausar o cambiar de canción, Rythm cancela el trabajo que ya no hace falta y ajusta las descargas a la carga y al estado térmico del móvil.
-- **Comparte la canción.** Desde el reproductor o una lista, pulsa **Share Song** para compartir o copiar el enlace directo de YouTube Music. Puedes hacerlo aunque el servicio de enlaces externos tarde en responder.
+- **DJ mientras usas el móvil.** Con la pantalla activa, el análisis de ritmo usa un solo hilo de baja prioridad y deja libre la GPU para que otras aplicaciones puedan responder con más fluidez.
+- **Cierre desde Recientes.** Al retirar Rythm de Recientes, la música de este móvil se pausa y se conserva la posición. Puedes cambiarlo en **Ajustes → Audio → Detener al cerrar desde Recientes**. Cambiar de aplicación o bloquear la pantalla mantiene la reproducción.
 
 ## Reproducción en Windows y Android
 
@@ -71,4 +71,4 @@ Capturas de Rythm 5.3.0 para Windows con una biblioteca de demostración. Pulsa 
 
 **Android** · Abre **Ajustes → Actualizaciones → Check for updates** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
 
-[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.5.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.5.2/Rythm-Windows-5.5.2-source.tar.gz) · [Código fuente y compilación de Android 2.6.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.2/Rythm-Android-2.6.2-source.tar.gz)
+[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.5.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.5.2/Rythm-Windows-5.5.2-source.tar.gz) · [Código fuente y compilación de Android 2.6.3](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.6.3/Rythm-Android-2.6.3-source.tar.gz)

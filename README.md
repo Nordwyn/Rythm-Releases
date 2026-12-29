@@ -3,23 +3,25 @@
   <img src="media/rythm-light.svg" alt="Rythm" width="196">
 </picture>
 
-[![Descargar Rythm 5.6.1 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
-[![Descargar Rythm 2.7.1 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.7.1/Rythm-Android.apk)
+[![Descargar Rythm 5.6.2 para Windows](media/descargar-windows.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/latest/download/Rythm-Setup.exe)
+[![Descargar Rythm 2.7.2 para Android](media/descargar-android.svg)](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.7.2/Rythm-Android.apk)
 
-**Windows 5.6.1 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.6.1)<br>
-**Android 2.7.1 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.7.1)
+**Windows 5.6.2 · x64** · El botón descarga el instalador único de la última versión estable. [Notas de Windows](https://github.com/Nordwyn/Rythm-Releases/releases/tag/v5.6.2)<br>
+**Android 2.7.2 · Android 12 o posterior · ARM64** · Una sola app para el móvil y Android Auto. [Notas de Android](https://github.com/Nordwyn/Rythm-Releases/releases/tag/android-v2.7.2)
 
 Rythm es un reproductor de YouTube Music para Windows y Android. Explora tu biblioteca, prepara la siguiente canción y ajusta el fundido entre ambas.
 
 [![Inicio de Rythm en Windows con la biblioteca, las portadas y el panel Sonando ahora](media/inicio.png)](media/inicio.png)
 
-## Novedades de Windows 5.6.1 y Android 2.7.1
+## Novedades de Windows 5.6.2 y Android 2.7.2
 
-En la página de un artista, **Reproducir** y **Aleatorio** usan la lista ampliada de canciones que ofrece YouTube Music. Puedes desplegar las cinco primeras para ver el resto. Si dos ediciones comparten título, Rythm las distingue para que puedas explorar las pistas de cada una.
+Ahora puedes decidir cuándo actualizar Rythm. En el próximo aviso, después de instalar esta versión, tendrás tres opciones.
 
-- **En Windows**, la discografía vuelve a mostrar los álbumes, sencillos, playlists y artistas similares que faltaban en algunas fichas en español. Si cambias de artista mientras carga un álbum, la reproducción y el botón **Seguir** respetan la ficha que tienes abierta.
-- **En Android**, al volver de un álbum recuperas la posición en la página del artista. Para destacar un lanzamiento reciente, Rythm compara el año de los álbumes y los sencillos.
-- **En ambas plataformas**, el reproductor se centra en el audio. Hemos retirado el selector de vídeo. Cuando la cola identifica una canción y su videoclip, da prioridad a la canción.
+- **Actualizar ahora** inicia la descarga.
+- **Recordármelo en 24 horas** aplaza el aviso un día. El plazo se mantiene aunque cierres Rythm.
+- **Omitir esta versión** silencia solo esa versión. La siguiente volverá a aparecer.
+
+Si cambias de opinión, puedes buscar la actualización desde **Ajustes** en cualquier momento. Cada dispositivo guarda su propia elección.
 
 ## Reproducción en Windows y Android
 
@@ -66,8 +68,8 @@ Capturas de Rythm 5.3.0 para Windows con una biblioteca de demostración. Pulsa 
 
 ## Actualizar desde la app
 
-**Windows** · Abre **Ajustes → Application → About Rythm** y pulsa **Buscar actualizaciones**. Elige **Actualizar ahora** y, cuando termine la descarga, **Reiniciar y actualizar**.
+**Windows** · Abre **Ajustes → Aplicación → Acerca de Rythm** y pulsa **Buscar actualizaciones**. Elige **Actualizar ahora** y, cuando termine la descarga, **Reiniciar y actualizar**.
 
-**Android** · Abre **Ajustes → Actualizaciones → Check for updates** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
+**Android** · Abre **Ajustes → Actualizaciones → Buscar actualizaciones** y confirma la instalación cuando Android te lo pida. Puedes actualizar la app que ya tienes sin desinstalarla.
 
-[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.6.1](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.6.1/Rythm-Windows-5.6.1-source.tar.gz) · [Código fuente y compilación de Android 2.7.1](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.7.1/Rythm-Android-2.7.1-source.tar.gz)
+[Ver todas las versiones](https://github.com/Nordwyn/Rythm-Releases/releases) · [Código fuente y compilación de Windows 5.6.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/v5.6.2/Rythm-Windows-5.6.2-source.tar.gz) · [Código fuente y compilación de Android 2.7.2](https://github.com/Nordwyn/Rythm-Releases/releases/download/android-v2.7.2/Rythm-Android-2.7.2-source.tar.gz)
